@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staff Portal Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card">
+            <div class="university-brand">
+    <img src="../Assets/Logos/karatina-logo.png" alt="Karatina University Logo">
+    <h1>KARATINA UNIVERSITY</h1>
+</div>
+
+            <h2>Staff Portal</h2>
+            <p>Login in to access your staff dashboard</p>
+
+            <form id="staff-login-form">
+
+                <div class="form-group">
+                    <label for="staff-id">Staff ID</label>
+                    <input
+                        type="text"
+                        id="staff-id"
+                        placeholder="Enter your Staff ID"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <div class="show-password">
+                    <input type="checkbox" id="show-password">
+                    <label for="show-password">Show Password</label>
+                </div>
+
+                <button type="submit">Login</button>
+
+                <p id="login-message"></p>
+
+            </form>
+
+         <a href="forgot-password.html">Forgot Password?</a>
+
+<br><br>
+
+<a href="../homepage.html" class="home-link">
+    ← Back to University Website
+</a>
+
+ <p>© 2026 Karatina University</p>
+
+        </div>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+</html>

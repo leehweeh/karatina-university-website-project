@@ -1,0 +1,998 @@
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F7FB;
+}
+
+/* Main container */
+.portal-container {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background-color: hsl(124, 90%, 15%);
+    color: white;
+    padding: 25px 20px;
+}
+
+/* University logo */
+.logo {
+    margin-bottom: 40px;
+}
+
+.logo h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.logo p {
+    color: #B8C9DF;
+    font-size: 13px;
+}
+
+/* Navigation */
+.navigation ul {
+    list-style: none;
+}
+
+.navigation li {
+    margin-bottom: 12px;
+}
+
+.navigation a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 6px;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    background-color: #2469B2;
+}
+/* Main dashboard area */
+.main-content {
+    flex: 1;
+    padding: 30px;
+}
+
+/* Top navigation */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.topbar h2 {
+    color: #14532D;
+    margin-bottom: 6px;
+}
+
+.topbar p {
+    color: #666;
+    font-size: 14px;
+}
+
+.student-profile {
+    background-color: #E4F0E6;
+    color: #14532D;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* Welcome section */
+.welcome-section {
+    background-color: #14532D;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.welcome-section h1 {
+    margin-bottom: 10px;
+}
+
+/* Dashboard cards */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    color: #14532D;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.card span {
+    color: #777;
+    font-size: 13px;
+}
+
+/* Hamburger menu button */
+.menu-toggle {
+    width: 42px;
+    height: 42px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.menu-toggle span {
+    width: 21px;
+    height: 2px;
+    background-color: #14532D;
+    border-radius: 2px;
+}
+
+/* Sidebar hiding animation */
+.sidebar {
+    transition: width 0.3s ease, padding 0.3s ease;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.sidebar.collapsed {
+    width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    border: none;
+}
+/* Dashboard details layout */
+.dashboard-details {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* Common card styling */
+.profile-card,
+.announcements-card,
+.events-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.profile-heading h2,
+.announcements-card h2,
+.events-card h2 {
+    color: #14532D;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Student profile */
+.profile-info {
+    text-align: center;
+}
+
+.profile-avatar {
+    width: 75px;
+    height: 75px;
+    background-color: #14532D;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 auto 15px;
+}
+
+.profile-info h3 {
+    color: #333;
+    margin-bottom: 7px;
+}
+
+.profile-info > p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.student-details {
+    text-align: left;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.student-details p {
+    font-size: 13px;
+    margin-bottom: 12px;
+    color: #555;
+}
+
+/* Announcements */
+.announcement {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.announcement:last-child {
+    border-bottom: none;
+}
+
+.announcement h4 {
+    color: #333;
+    margin-bottom: 7px;
+}
+
+.announcement p {
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.announcement span {
+    color: #27834A;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* Upcoming events */
+.events-card {
+    grid-column: 1 / -1;
+}
+
+.event {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.event-date {
+    background-color: #E4F0E6;
+    color: #14532D;
+    width: 55px;
+    min-width: 55px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.event-date strong {
+    display: block;
+    font-size: 20px;
+}
+
+.event-date span {
+    font-size: 11px;
+}
+
+.event h4 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.event p {
+    color: #777;
+    font-size: 13px;
+}
+/* ACADEMICS SECTION */
+
+.academics-section {
+    margin-top: 40px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h1 {
+    color: #14532D;
+    margin-bottom: 8px;
+}
+
+.section-heading p {
+    color: #777;
+    font-size: 14px;
+}
+
+.academic-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.academic-card,
+.units-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.academic-card h3 {
+    color: #14532D;
+    margin-bottom: 12px;
+}
+
+.academic-card p {
+    color: #555;
+    font-size: 14px;
+}
+
+.units-card h2 {
+    color: #14532D;
+    margin-bottom: 20px;
+}
+
+.units-card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.units-card th,
+.units-card td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.units-card th {
+    background-color: #E4F0E6;
+    color: #14532D;
+}
+/* FINANCE SECTION */
+
+.finance-section {
+    margin-top: 40px;
+}
+
+.finance-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.finance-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.finance-card h3 {
+    color: #14532D;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.finance-card p {
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.finance-card span {
+    color: #777;
+    font-size: 13px;
+}
+
+.balance-card p {
+    color: #B45309;
+}
+
+.payment-progress-card,
+.payment-history-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.payment-progress-card h2,
+.payment-history-card h2 {
+    color: #14532D;
+    margin-bottom: 20px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #E4F0E6;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.progress-fill {
+    width: 85.3%;
+    height: 100%;
+    background-color: #27834A;
+    border-radius: 10px;
+}
+
+.payment-progress-card > p {
+    color: #777;
+    font-size: 13px;
+}
+
+.payment-history-card table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+.payment-history-card th,
+.payment-history-card td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+}
+
+.payment-history-card th {
+    background-color: #E4F0E6;
+    color: #14532D;
+}
+
+#download-statement {
+    background-color: #14532D;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#download-statement:hover {
+    background-color: #27834A;
+}
+
+#finance-message {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #27834A;
+}
+/* LIBRARY SECTION */
+
+.library-section {
+    margin-top: 40px;
+}
+
+.library-overview {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.library-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.library-card h3 {
+    color: #14532D;
+    margin-bottom: 12px;
+}
+
+.library-card p {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.library-card span {
+    color: #777;
+    font-size: 13px;
+}
+
+.library-search-card,
+.library-resources,
+.library-hours {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.library-search-card h2,
+.library-resources h2,
+.library-hours h2 {
+    color: #14532D;
+    margin-bottom: 20px;
+}
+
+#library-search {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+#library-search:focus {
+    outline: none;
+    border-color: #27834A;
+}
+
+.resource-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.resource-icon {
+    font-size: 30px;
+}
+
+.resource-info {
+    flex: 1;
+}
+
+.resource-info h3 {
+    color: #333;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.resource-info p,
+.resource-info span {
+    color: #777;
+    font-size: 12px;
+}
+
+.resource-button {
+    background-color: #14532D;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.resource-button:hover {
+    background-color: #27834A;
+}
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.hours-row strong {
+    color: #14532D;
+}
+
+#library-message {
+    margin-top: 15px;
+    color: #27834A;
+    font-size: 13px;
+}
+/* NEWS AND ANNOUNCEMENTS */
+
+.news-section {
+    margin-top: 40px;
+}
+
+.news-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.news-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.news-category {
+    display: inline-block;
+    background: #E4F0E6;
+    color: #14532D;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.news-card h2 {
+    color: #14532D;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.news-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.news-card small {
+    color: #888;
+}
+/* STUDENT RESOURCES SECTION */
+
+.resources-section {
+    margin-top: 40px;
+}
+
+.resources-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.resource-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.resource-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.resource-card h2 {
+    color: #14532D;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.resource-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.resource-card span {
+    color: #27834A;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* STUDENTS SECTION */
+.students-section {
+    margin-top: 40px;
+}
+
+.students-section .section-heading {
+    margin-bottom: 25px;
+}
+
+.students-section .section-heading h1 {
+    color: #14532D;
+    margin-bottom: 8px;
+}
+
+.students-section .section-heading p {
+    color: #666;
+}
+
+/* STUDENT PROFILE CARD */
+.student-info-card,
+.results-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.student-info-card h2,
+.results-card h2 {
+    color: #14532D;
+    margin-bottom: 18px;
+}
+
+.student-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.student-details p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* RESULTS TABLE */
+.results-card {
+    overflow-x: auto;
+}
+
+.results-card > p {
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.results-card table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.results-card th {
+    background: #14532D;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+.results-card td {
+    padding: 13px;
+    border-bottom: 1px solid #ddd;
+    color: #444;
+}
+
+.results-card tbody tr:nth-child(even) {
+    background: #F5F8F5;
+}
+
+.results-card tbody tr:hover {
+    background: #E4F0E6;
+}
+
+.results-note {
+    margin-top: 18px;
+    font-size: 13px;
+    color: #888;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .student-details {
+        grid-template-columns: 1fr;
+    }
+
+    .student-info-card,
+    .results-card {
+        padding: 15px;
+    }
+}
+
+/* ABOUT SECTION */
+.about-section {
+    margin-top: 40px;
+}
+
+.about-section .section-heading {
+    margin-bottom: 25px;
+}
+
+.about-section .section-heading h1 {
+    color: #14532D;
+    margin-bottom: 8px;
+}
+
+.about-section .section-heading p {
+    color: #666;
+}
+
+.about-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.about-card h2 {
+    color: #14532D;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.about-card ul {
+    padding-left: 25px;
+    color: #555;
+}
+
+.about-card li {
+    font-size: 14px;
+    line-height: 2;
+}
+
+/* UNIVERSITY SIDEBAR LOGO */
+
+.logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 12px;
+    background-color: white;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+/* ==================================
+   MOBILE RESPONSIVE LAYOUT
+================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* Main portal layout */
+    .portal-container {
+        display: block;
+        width: 100%;
+        min-width: 0;
+        overflow-x: hidden;
+    }
+
+    /* Hide sidebar outside the screen */
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -270px;
+        width: 250px;
+        height: 100vh;
+        min-height: 100vh;
+        padding: 25px 20px;
+        overflow-y: auto;
+        z-index: 1000;
+        transition: left 0.3s ease;
+    }
+
+    /* Show sidebar when hamburger is clicked */
+    .sidebar.mobile-open {
+        left: 0;
+    }
+
+    /* Main dashboard occupies full screen */
+    .main-content {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        margin: 0;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    /* Top navigation */
+    .topbar {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 12px;
+        box-sizing: border-box;
+    }
+
+    .menu-toggle {
+        display: flex;
+        flex-shrink: 0;
+        position: relative;
+        z-index: 1001;
+    }
+
+    /* Stack dashboard cards vertically */
+    .dashboard-cards,
+    .academic-summary,
+    .finance-summary,
+    .library-overview {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-details,
+    .news-container,
+    .resources-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Student details */
+    .student-details {
+        grid-template-columns: 1fr;
+    }
+
+    /* Keep tables scrollable */
+    .units-card,
+    .payment-history-card,
+    .results-card {
+        max-width: 100%;
+        overflow-x: auto;
+    }
+
+    /* Prevent images from overflowing */
+    img {
+        max-width: 100%;
+    }
+
+    /* Prevent horizontal scrolling */
+    body {
+        overflow-x: hidden;
+    }
+}
+/* BACK TO TOP BUTTON */
+#back-to-top {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: #14532D;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease;
+}
+
+#back-to-top:hover {
+    background-color: #166534;
+}

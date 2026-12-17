@@ -1,0 +1,455 @@
+/* ==================================
+   1. GENERAL STYLING
+================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F8F5;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* ==================================
+   2. UNIVERSITY HEADER
+================================== */
+
+.main-header {
+    background-color: #14532D;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.university-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.university-brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    background-color: white;
+    padding: 5px;
+    border-radius: 6px;
+}
+
+.university-brand h1 {
+    font-size: 20px;
+}
+
+.university-brand p {
+    font-size: 12px;
+}
+
+.navigation {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: #C5E1C5;
+}
+
+.navigation .apply-link {
+    background-color: white;
+    color: #14532D;
+    padding: 9px 15px;
+    border-radius: 5px;
+}
+
+/* HAMBURGER BUTTON */
+
+.menu-toggle {
+    display: none;
+    background-color: #14532D;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    width: 45px;
+    height: 42px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 24px;
+    height: 3px;
+    background-color: white;
+    margin: 5px auto;
+    border-radius: 3px;
+}
+
+
+/* ==================================
+   3. HERO SECTION
+================================== */
+
+.hero {
+    min-height: 350px;
+    background: linear-gradient(
+        rgba(20, 83, 45, 0.88),
+        rgba(20, 83, 45, 0.88)
+    ),
+    url("../Assets/Images/university-campus.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: white;
+    color: #14532D;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.hero-button:hover {
+    background-color: #DCEBDD;
+}
+
+
+/* ==================================
+   4. INTRODUCTION
+================================== */
+
+.intro-section {
+    text-align: center;
+    padding: 55px 10%;
+}
+
+.intro-section h2 {
+    color: #14532D;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.intro-section p {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* ==================================
+   5. ADMISSION PROCESS
+================================== */
+
+.process-section {
+    padding: 50px 8%;
+    background-color: white;
+    text-align: center;
+}
+
+.process-section h2 {
+    color: #14532D;
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+.process-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.process-card {
+    background-color: #F5F8F5;
+    padding: 25px 18px;
+    border-radius: 10px;
+    border-top: 4px solid #14532D;
+}
+
+.process-card h3 {
+    color: #14532D;
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+
+/* ==================================
+   6. REQUIREMENTS
+================================== */
+
+.requirements-section {
+    padding: 50px 10%;
+}
+
+.requirements-section h2 {
+    color: #14532D;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.requirements-section ul {
+    margin: 20px 0 20px 25px;
+}
+
+.requirements-section li {
+    margin-bottom: 10px;
+}
+
+.notice {
+    background-color: #E5F0E6;
+    border-left: 5px solid #14532D;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+
+/* ==================================
+   7. APPLICATION FORM
+================================== */
+
+.application-section {
+    background-color: white;
+    padding: 50px 8%;
+}
+
+.application-section h2 {
+    text-align: center;
+    color: #14532D;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.application-section > p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#application-form {
+    max-width: 750px;
+    margin: auto;
+    background-color: #F5F8F5;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #14532D;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #14532D;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-group input {
+    width: auto;
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+#application-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #14532D;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#application-form button:hover {
+    background-color: #27834A;
+}
+
+#application-message {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+/* ==================================
+   8. FOOTER
+================================== */
+
+.footer {
+    background-color: #14532D;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer p {
+    margin: 5px;
+}
+
+
+/* ==================================
+   9. RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 900px) {
+
+    .process-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .main-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .university-brand {
+        flex-direction: row;
+        text-align: left;
+        gap: 8px;
+    }
+
+    .university-brand img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .university-brand h1 {
+        font-size: 16px;
+    }
+
+    .university-brand p {
+        font-size: 11px;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex-shrink: 0;
+    }
+
+    .navigation {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 12px;
+        padding: 15px 0;
+        border-top: 1px solid #E5EFE5;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .process-container {
+        grid-template-columns: 1fr;
+    }
+
+    #application-form {
+        padding: 20px;
+    }
+
+    .requirements-section,
+    .application-section {
+        padding: 35px 6%;
+    }
+
+}
+/* ==================================
+   10. BACK TO TOP BUTTON
+================================== */
+
+#back-to-top {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: #14532D;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease;
+}
+
+#back-to-top:hover {
+    background-color: #166534;
+}

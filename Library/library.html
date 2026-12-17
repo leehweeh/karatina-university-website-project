@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>University Library | Karatina University</title>
+
+    <link rel="stylesheet" href="library.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="university-brand">
+
+            <img src="../Assets/Logos/karatina-logo.png"
+                 alt="Karatina University Logo">
+
+            <div>
+                <h1>KARATINA UNIVERSITY</h1>
+                <p>University Library</p>
+            </div>
+
+        </div>
+
+        <!-- MOBILE MENU BUTTON -->
+
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-navigation">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <!-- NAVIGATION -->
+
+        <nav class="navigation" id="main-navigation">
+
+            <a href="../homepage.html">Home</a>
+            <a href="#about">About Library</a>
+            <a href="#services">Services</a>
+            <a href="#resources">Resources</a>
+            <a href="#guidelines">Guidelines</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h2>Welcome to Karatina University Library</h2>
+
+            <p>
+                Discover knowledge, access information and
+                support your academic and research journey.
+            </p>
+
+            <a href="#resources" class="hero-button">
+                Explore Library Resources
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT LIBRARY -->
+
+    <section class="section" id="about">
+
+        <h2>About Our Library</h2>
+
+        <p>
+            The Karatina University Library supports teaching,
+            learning and research by providing access to
+            academic information resources and study facilities.
+
+            It serves students, lecturers, researchers and
+            other members of the university community.
+        </p>
+
+    </section>
+
+    <!-- LIBRARY SERVICES -->
+
+    <section class="section services-section" id="services">
+
+        <h2>Our Library Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+
+                <h3>Book Lending</h3>
+
+                <p>
+                    Access printed books and borrow available
+                    learning materials according to library
+                    borrowing procedures.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <h3>Research Support</h3>
+
+                <p>
+                    Get assistance in locating academic
+                    information and conducting research.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <h3>Digital Resources</h3>
+
+                <p>
+                    Explore electronic learning materials,
+                    academic journals and digital information
+                    resources.
+                </p>
+
+            </div>
+
+            <div class="service-card">
+
+                <h3>Study Facilities</h3>
+
+                <p>
+                    Use designated study spaces to support
+                    individual learning and academic work.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LIBRARY RESOURCES -->
+
+    <section class="section" id="resources">
+
+        <h2>Explore Library Resources</h2>
+
+        <p class="section-description">
+            Search the available resource categories below.
+        </p>
+
+        <input
+            type="text"
+            id="resource-search"
+            placeholder="Search library resources..."
+        >
+
+        <select id="category-filter">
+
+            <option value="all">All Categories</option>
+            <option value="Printed Resources">Printed Resources</option>
+            <option value="Digital Resources">Digital Resources</option>
+            <option value="Research Resources">Research Resources</option>
+            <option value="Study Materials">Study Materials</option>
+
+        </select>
+
+        <div class="resource-container" id="resource-container">
+
+            <!-- RESOURCE 1 -->
+
+            <div class="resource-card">
+
+                <h3>Books and Textbooks</h3>
+
+                <p>
+                    Academic books and textbooks supporting
+                    different university programmes.
+                </p>
+
+                <span>Printed Resources</span>
+
+                <button class="details-button" type="button">
+                    View Details
+                </button>
+
+                <p class="resource-details" hidden>
+                    This category includes textbooks, reference
+                    books and other printed academic materials
+                    that support university learning and research.
+                </p>
+
+            </div>
+
+            <!-- RESOURCE 2 -->
+
+            <div class="resource-card">
+
+                <h3>Electronic Journals</h3>
+
+                <p>
+                    Scholarly publications and research articles
+                    for academic reference.
+                </p>
+
+                <span>Digital Resources</span>
+
+                <button class="details-button" type="button">
+                    View Details
+                </button>
+
+                <p class="resource-details" hidden>
+                    Electronic journals contain scholarly articles
+                    published by researchers and academic experts.
+                    They help students and lecturers access current
+                    research and academic information.
+                </p>
+
+            </div>
+
+            <!-- RESOURCE 3 -->
+
+            <div class="resource-card">
+
+                <h3>Research Publications</h3>
+
+                <p>
+                    Academic research materials, reports and
+                    scholarly publications.
+                </p>
+
+                <span>Research Resources</span>
+
+                <button class="details-button" type="button">
+                    View Details
+                </button>
+
+                <p class="resource-details" hidden>
+                    This category includes academic papers,
+                    research reports and scholarly publications
+                    that provide information for academic study
+                    and further research.
+                </p>
+
+            </div>
+
+            <!-- RESOURCE 4 -->
+
+            <div class="resource-card">
+
+                <h3>Past Examination Papers</h3>
+
+                <p>
+                    Examination revision materials for
+                    supporting student preparation.
+                </p>
+
+                <span>Study Materials</span>
+
+                <button class="details-button" type="button">
+                    View Details
+                </button>
+
+                <p class="resource-details" hidden>
+                    Past examination papers provide examples
+                    of previous assessments. Students can use
+                    them to practise answering questions and
+                    prepare for upcoming examinations.
+                </p>
+
+            </div>
+
+            <!-- RESOURCE 5 -->
+
+            <div class="resource-card">
+
+                <h3>Theses and Dissertations</h3>
+
+                <p>
+                    Academic research documents produced
+                    by students and researchers.
+                </p>
+
+                <span>Research Resources</span>
+
+                <button class="details-button" type="button">
+                    View Details
+                </button>
+
+                <p class="resource-details" hidden>
+                    Theses and dissertations are academic research
+                    documents prepared by students as part of
+                    their degree programmes. They provide useful
+                    examples of research methods and findings.
+                </p>
+
+            </div>
+
+            <!-- RESOURCE 6 -->
+
+            <div class="resource-card">
+
+                <h3>Online Databases</h3>
+
+                <p>
+                    Electronic information databases for
+                    academic research and learning.
+                </p>
+
+                <span>Digital Resources</span>
+
+                <button class="details-button" type="button">
+                    View Details
+                </button>
+
+                <p class="resource-details" hidden>
+                    Online databases organise electronic academic
+                    information, including journal articles,
+                    research papers and other scholarly materials.
+                    They support information searching and research.
+                </p>
+
+            </div>
+
+        </div>
+
+        <p id="no-results">
+            No matching resources found.
+        </p>
+
+    </section>
+
+    <!-- LIBRARY GUIDELINES -->
+
+    <section class="section guidelines-section" id="guidelines">
+
+        <h2>Library Rules and Guidelines</h2>
+
+        <ul>
+
+            <li>Maintain silence within designated study areas.</li>
+
+            <li>Handle library books and equipment carefully.</li>
+
+            <li>Return borrowed materials according to their due dates.</li>
+
+            <li>Keep the library environment clean.</li>
+
+            <li>Respect other library users.</li>
+
+            <li>Follow library borrowing and access procedures.</li>
+
+        </ul>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="section contact-section" id="contact">
+
+        <h2>Library Information</h2>
+
+        <p>
+            For assistance with library services, resources
+            and access procedures, contact the university
+            through its official communication channels.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <p>
+            &copy; 2026 Karatina University.
+            All Rights Reserved.
+        </p>
+
+        <a href="../homepage.html" class="home-link">Back to University Homepage</a>
+
+    </footer>
+       <!-- BACK TO TOP BUTTON -->
+    <button id="back-to-top" title="Back to Top">↑</button>
+
+    <script src="library.js"></script>
+     
+
+    
+
+</body>
+
+</html>

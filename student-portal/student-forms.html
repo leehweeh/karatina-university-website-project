@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Forms | Student Portal</title>
+
+    <style>
+
+        /* GENERAL STYLING */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F5F8F5;
+            padding: 30px;
+            line-height: 1.7;
+        }
+
+        /* MAIN CONTAINER */
+
+        .forms-container {
+            max-width: 950px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        /* HEADINGS */
+
+        h1, h2 {
+            color: #14532D;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        /* FORM CARDS */
+
+        .form-card {
+            background: #F5F8F5;
+            padding: 20px;
+            margin-bottom: 18px;
+            border-radius: 8px;
+            border-left: 4px solid #27834A;
+        }
+
+        .form-card h2 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .form-card p {
+            color: #555;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .form-label {
+            display: inline-block;
+            background: #E4F0E6;
+            color: #14532D;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+
+        /* NOTICE */
+
+        .forms-notice {
+            background: #E4F0E6;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 25px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        /* BACK BUTTON */
+
+        .back-button {
+            display: inline-block;
+            margin-top: 25px;
+            background: #14532D;
+            color: white;
+            padding: 11px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .back-button:hover {
+            background: #27834A;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 12px;
+            }
+
+            .forms-container {
+                padding: 18px;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+
+            .form-card h2 {
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="forms-container">
+
+        <h1>Student Forms</h1>
+
+        <p class="description">
+            Find common forms used for academic requests,
+            financial enquiries and student services.
+        </p>
+
+        <!-- ACADEMIC REQUEST FORM -->
+
+       <a href="academic-request.html" class="form-card"
+   style="display:block; text-decoration:none; color:inherit;">
+
+    <h2>1. Academic Request Form</h2>
+
+    <p>
+        Used by students who want to submit academic
+        requests such as course-related enquiries
+        or special academic considerations.
+    </p>
+
+    <span class="form-label">Academic Services</span>
+
+</a>
+
+        <!-- FEE ENQUIRY FORM -->
+
+      <a href="fee-enquiry.html" class="form-card"
+   style="display:block; text-decoration:none; color:inherit;">
+
+    <h2>2. Fee Enquiry Form</h2>
+
+    <p>
+        Used to raise questions or enquiries
+        concerning student fee payments,
+        balances and financial records.
+    </p>
+
+    <span class="form-label">Finance Department</span>
+
+</a>
+
+        <!-- DEFERMENT FORM -->
+
+     <a href="semester-deferment.html" class="form-card"
+   style="display:block; text-decoration:none; color:inherit;">
+
+    <h2>3. Semester Deferment Form</h2>
+
+    <p>
+        Used by students requesting permission
+        to temporarily postpone their studies
+        for an appropriate reason.
+    </p>
+
+    <span class="form-label">Academic Administration</span>
+
+</a>
+
+        <!-- STUDENT CLEARANCE FORM -->
+
+      <a href="student-clearance.html" class="form-card"
+   style="display:block; text-decoration:none; color:inherit;">
+
+    <h2>4. Student Clearance Form</h2>
+
+    <p>
+        Used during the clearance process when
+        students are completing their studies
+        or leaving the university.
+    </p>
+
+    <span class="form-label">Student Services</span>
+
+</a>
+
+        <a href="my-request.html" class="back-button">
+    View My Academic Requests
+</a>
+  <!-- BACK BUTTON -->
+
+        <a href="index.html#resources" class="back-button">
+            Back to Student Resources
+        </a>
+
+    </div>
+
+</body>
+
+</html>

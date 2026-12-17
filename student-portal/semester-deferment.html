@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semester Deferment Form</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F5F8F5;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        .form-container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            color: #14532D;
+            margin-bottom: 10px;
+        }
+
+        .intro {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        button {
+            background: #14532D;
+            color: white;
+            border: none;
+            padding: 13px 22px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #27834A;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #14532D;
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h1>Semester Deferment Form</h1>
+
+        <p class="intro">
+            Complete this form if you are requesting permission
+            to temporarily postpone your studies for an appropriate reason.
+        </p>
+
+        <form id="deferment-form">
+
+            <label for="student-name">Full Name</label>
+            <input type="text" id="student-name" required>
+
+            <label for="admission-number">Admission Number</label>
+            <input type="text" id="admission-number" required>
+
+            <label for="course">Course</label>
+            <input type="text" id="course" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required>
+
+            <label for="semester">Semester to Defer</label>
+            <select id="semester" required>
+                <option value="">Select Semester</option>
+                <option>Semester 1</option>
+                <option>Semester 2</option>
+            </select>
+
+            <label for="academic-year">Academic Year</label>
+            <input type="text" id="academic-year"
+                   placeholder="e.g. 2026/2027" required>
+
+            <label for="reason">Reason for Deferment</label>
+            <textarea id="reason"
+                      placeholder="Explain why you are requesting deferment..."
+                      required></textarea>
+
+            <button type="submit">Submit Deferment Request</button>
+
+        </form>
+
+        <a href="student-forms.html" class="back-link">
+            ← Back to Student Forms
+        </a>
+
+    </div>
+    <script>
+const defermentForm = document.getElementById("deferment-form");
+
+defermentForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const request = {
+        referenceNumber: "DEF" + Date.now(),
+        studentName: document.getElementById("student-name").value,
+        admissionNumber: document.getElementById("admission-number").value,
+        course: document.getElementById("course").value,
+        email: document.getElementById("email").value,
+        semester: document.getElementById("semester").value,
+        academicYear: document.getElementById("academic-year").value,
+        reason: document.getElementById("reason").value,
+        status: "Pending",
+        dateSubmitted: new Date().toLocaleString()
+    };
+
+    let requests = JSON.parse(localStorage.getItem("defermentRequests")) || [];
+
+    requests.push(request);
+
+    localStorage.setItem("defermentRequests", JSON.stringify(requests));
+
+    alert(
+        "Deferment request submitted successfully!\n\n" +
+        "Reference Number: " + request.referenceNumber +
+        "\nStatus: Pending"
+    );
+
+    defermentForm.reset();
+});
+</script>
+
+</body>
+</html>

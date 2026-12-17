@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Application Records | Karatina University</title>
+
+    <link rel="stylesheet" href="application-records.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="university-brand">
+            <img src="../Assets/Logos/karatina-logo.png"
+                 alt="Karatina University Logo">
+
+            <h1>KARATINA UNIVERSITY</h1>
+        </div>
+
+        <p>Admissions Application Records</p>
+
+    </header>
+
+
+    <main class="container">
+
+        <div class="page-heading">
+            <h2>Submitted Applications</h2>
+
+            <p>
+                View and manage applications submitted
+                through the online application form.
+            </p>
+        </div>
+
+
+        <div class="summary-card">
+
+            <h3>Total Applications</h3>
+
+            <p id="total-applications">0</p>
+
+        </div>
+
+
+        <div class="records-section">
+
+            <h3>Applicant Records</h3>
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search by name or reference number..."
+            >
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Reference</th>
+                            <th>Full Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>County</th>
+                            <th>Qualification</th>
+                            <th>Programme</th>
+                            <th>Study Mode</th>
+                            <th>Date Submitted</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="applications-table">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="empty-message">
+                No applications have been submitted yet.
+            </p>
+
+        </div>
+
+
+        <a href="apply-now.html" class="back-link">
+            Back to Apply Now
+        </a>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <p>
+            &copy; 2026 Karatina University.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="application-records.js"></script>
+
+</body>
+
+</html>

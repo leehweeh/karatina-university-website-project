@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Academic Requests | Student Portal</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F5F8F5;
+            padding: 30px;
+            line-height: 1.6;
+        }
+
+        .requests-container {
+            max-width: 950px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            color: #14532D;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        .request-card {
+            background: #F5F8F5;
+            padding: 20px;
+            margin-bottom: 18px;
+            border-radius: 8px;
+            border-left: 4px solid #27834A;
+        }
+
+        .request-card h2 {
+            color: #14532D;
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+
+        .request-card p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 8px;
+            overflow-wrap: anywhere;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .pending {
+            background: #FFF3CD;
+            color: #856404;
+        }
+
+        .approved {
+            background: #D4EDDA;
+            color: #155724;
+        }
+
+        .rejected {
+            background: #F8D7DA;
+            color: #721C24;
+        }
+
+        .empty-message {
+            background: #F5F8F5;
+            padding: 25px;
+            text-align: center;
+            border-radius: 8px;
+            color: #666;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            background: #14532D;
+            color: white;
+            padding: 11px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .back-button:hover {
+            background: #27834A;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            .requests-container {
+                padding: 18px;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="requests-container">
+
+        <h1>My Academic Requests</h1>
+
+        <p class="description">
+            View the academic requests you have submitted
+            and check their current status.
+        </p>
+
+        <div id="requests-list"></div>
+
+        <a href="student-forms.html" class="back-button">
+            Back to Student Forms
+        </a>
+
+    </div>
+
+
+    <script>
+
+        // GET SAVED REQUESTS
+        const requests = JSON.parse(
+            localStorage.getItem("academicRequests")
+        ) || [];
+
+        // GET THE DISPLAY AREA
+        const requestsList = document.getElementById("requests-list");
+
+        // CHECK WHETHER REQUESTS EXIST
+        if (requests.length === 0) {
+
+            requestsList.innerHTML = `
+                <div class="empty-message">
+                    <h3>No Requests Found</h3>
+                    <p>You have not submitted any academic requests yet.</p>
+                </div>
+            `;
+
+        } else {
+
+            // DISPLAY EACH REQUEST
+            requests.forEach(function(request) {
+
+                const card = document.createElement("div");
+                card.className = "request-card";
+
+                const statusClass = {
+                    "Pending": "pending",
+                    "Approved": "approved",
+                    "Rejected": "rejected"
+                }[request.status] || "pending";
+
+                const heading = document.createElement("h2");
+                heading.textContent = request.requestType;
+
+                const details = [
+                    ["Reference Number", request.referenceNumber],
+                    ["Student Name", request.studentName],
+                    ["Admission Number", request.admissionNumber],
+                    ["Course", request.course],
+                    ["Email", request.email],
+                    ["Date Submitted", request.dateSubmitted],
+                    ["Reason", request.reason]
+                ];
+
+                card.appendChild(heading);
+
+                details.forEach(function(detail) {
+
+                    const paragraph = document.createElement("p");
+                    paragraph.textContent = detail[0] + ": " + detail[1];
+
+                    card.appendChild(paragraph);
+
+                });
+
+                const statusParagraph = document.createElement("p");
+                statusParagraph.textContent = "Status: ";
+
+                const statusBadge = document.createElement("span");
+                statusBadge.className = "status " + statusClass;
+                statusBadge.textContent = request.status || "Pending";
+
+                statusParagraph.appendChild(statusBadge);
+                card.appendChild(statusParagraph);
+
+                requestsList.appendChild(card);
+
+            });
+
+        }
+
+    </script>
+
+</body>
+
+</html>

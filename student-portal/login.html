@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Login | Karatina University</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-box">
+
+            <div class="university-logo">
+             <div class="university-brand">
+    <img src="../Assets/Logos/karatina-logo.png" alt="Karatina University Logo">
+    <h1>KARATINA UNIVERSITY</h1>
+</div>
+                <p>Student Portal</p>
+            </div>
+
+            <h2>Student Login</h2>
+            <p class="instruction">Enter your admission number and password to continue.</p>
+
+            <form id="login-form">
+
+                <div class="form-group">
+                    <label for="admission">Admission Number</label>
+                    <input
+                        type="text"
+                        id="admission"
+                        placeholder="e.g. P100/1234/2025"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <div class="login-options">
+                    <label>
+                        <input type="checkbox" id="show-password">
+                        Show password
+                    </label>
+
+                  <a href="forgot-password.html">Forgot password?</a>
+                </div>
+
+                <button type="submit">Login</button>
+
+                <p id="message"></p>
+
+            </form>
+
+          <div class="login-footer">
+
+    <a href="../homepage.html" class="home-link">
+        ← Back to University Website
+    </a>
+
+    <p>© 2026 Karatina University</p>
+
+</div>
+
+        </div>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+</html>

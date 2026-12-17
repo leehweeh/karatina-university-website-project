@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Handbook</title>
+
+    <style>
+        .handbook-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.print-button {
+    background: #14532D;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.print-button:hover {
+    background: #27834A;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .handbook-container {
+        max-width: 100%;
+    }
+
+    .handbook-section {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    .handbook-actions {
+        display: none;
+    }
+}
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F5F8F5;
+            margin: 0;
+            padding: 30px 15px;
+            color: #444;
+        }
+
+        .handbook-container {
+            max-width: 950px;
+            margin: auto;
+        }
+
+        .handbook-header {
+            background: #14532D;
+            color: white;
+            padding: 35px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .handbook-header h1 {
+            margin-top: 0;
+            font-size: 30px;
+        }
+
+        .handbook-header p {
+            line-height: 1.7;
+        }
+
+        .handbook-section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            scroll-margin-top: 20px;
+        }
+
+        .handbook-section h2 {
+            color: #14532D;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .handbook-section p {
+            line-height: 1.8;
+        }
+
+        .handbook-section ul {
+            padding-left: 25px;
+        }
+
+        .handbook-section li {
+            line-height: 1.9;
+            margin-bottom: 5px;
+        }
+
+        .handbook-section a {
+            color: #14532D;
+            text-decoration: none;
+        }
+
+        .handbook-section a:hover {
+            color: #27834A;
+            text-decoration: underline;
+        }
+
+        .handbook-note {
+            background: #E4F0E6;
+            padding: 18px;
+            border-left: 4px solid #27834A;
+            border-radius: 5px;
+            margin-top: 20px;
+            line-height: 1.7;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 10px;
+            margin-bottom: 25px;
+            color: #14532D;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="handbook-container">
+
+    <!-- HANDBOOK HEADER -->
+    <div class="handbook-header">
+        <h1>Student Handbook</h1>
+
+        <p>
+            Welcome to the Student Handbook. This guide provides
+            students with general information about academic
+            responsibilities, university procedures, student
+            conduct and available support services.
+        </p>
+    </div>
+
+    <!-- TABLE OF CONTENTS -->
+    <div class="handbook-section">
+        <h2>Table of Contents</h2>
+
+        <ul>
+            <li><a href="#admission">Admission and Registration</a></li>
+            <li><a href="#academic">Academic Responsibilities</a></li>
+            <li><a href="#examinations">Examination Regulations</a></li>
+            <li><a href="#fees">Fee Payment Guidelines</a></li>
+            <li><a href="#conduct">Student Conduct and Discipline</a></li>
+            <li><a href="#library">Library Services and Regulations</a></li>
+            <li><a href="#ict">ICT and Computer Laboratory Rules</a></li>
+            <li><a href="#support">Student Support Services</a></li>
+            <li><a href="#responsibilities">General Student Responsibilities</a></li>
+        </ul>
+    </div>
+
+    <!-- 1. ADMISSION AND REGISTRATION -->
+    <div class="handbook-section" id="admission">
+        <h2>1. Admission and Registration</h2>
+
+        <p>
+            Students are expected to complete the required
+            admission and registration procedures before
+            participating in academic activities.
+        </p>
+
+        <ul>
+            <li>Provide accurate personal and academic information.</li>
+            <li>Complete course and semester registration.</li>
+            <li>Keep your student identification details safe.</li>
+            <li>Update your contact information when necessary.</li>
+        </ul>
+    </div>
+
+    <!-- 2. ACADEMIC RESPONSIBILITIES -->
+    <div class="handbook-section" id="academic">
+        <h2>2. Academic Responsibilities</h2>
+
+        <p>Every student is expected to:</p>
+
+        <ul>
+            <li>Attend scheduled lectures and practical sessions.</li>
+            <li>Complete assignments and coursework on time.</li>
+            <li>Participate actively in academic activities.</li>
+            <li>Register for the required academic units.</li>
+            <li>Monitor academic progress and examination results.</li>
+        </ul>
+    </div>
+
+    <!-- 3. EXAMINATION REGULATIONS -->
+    <div class="handbook-section" id="examinations">
+        <h2>3. Examination Regulations</h2>
+
+        <ul>
+            <li>Attend examinations according to the official timetable.</li>
+            <li>Carry the required student identification.</li>
+            <li>Follow instructions given by examination officials.</li>
+            <li>Avoid examination malpractice and unauthorized assistance.</li>
+            <li>Observe the university's examination procedures.</li>
+        </ul>
+    </div>
+
+    <!-- 4. FEE PAYMENT GUIDELINES -->
+    <div class="handbook-section" id="fees">
+        <h2>4. Fee Payment Guidelines</h2>
+
+        <ul>
+            <li>Check your fee balance through the appropriate university channels.</li>
+            <li>Pay fees using officially approved payment methods.</li>
+            <li>Keep payment receipts and transaction references.</li>
+            <li>Raise an enquiry if a payment is not reflected in your account.</li>
+        </ul>
+    </div>
+
+    <!-- 5. STUDENT CONDUCT -->
+    <div class="handbook-section" id="conduct">
+        <h2>5. Student Conduct and Discipline</h2>
+
+        <p>
+            Students are expected to maintain respectful and
+            responsible behaviour within the university community.
+        </p>
+
+        <ul>
+            <li>Respect lecturers, staff and fellow students.</li>
+            <li>Protect university property and facilities.</li>
+            <li>Avoid harassment, bullying and discrimination.</li>
+            <li>Follow applicable university rules and regulations.</li>
+        </ul>
+    </div>
+
+    <!-- 6. LIBRARY SERVICES -->
+    <div class="handbook-section" id="library">
+        <h2>6. Library Services and Regulations</h2>
+
+        <ul>
+            <li>Maintain silence in designated study areas.</li>
+            <li>Handle library materials responsibly.</li>
+            <li>Return borrowed materials within the required period.</li>
+            <li>Follow library borrowing and access procedures.</li>
+        </ul>
+    </div>
+
+    <!-- 7. ICT RULES -->
+    <div class="handbook-section" id="ict">
+        <h2>7. ICT and Computer Laboratory Rules</h2>
+
+        <ul>
+            <li>Use university computers and networks responsibly.</li>
+            <li>Do not access unauthorized systems or accounts.</li>
+            <li>Protect your passwords and login credentials.</li>
+            <li>Do not install unauthorized software on university computers.</li>
+            <li>Report technical problems to the ICT support team.</li>
+        </ul>
+    </div>
+
+    <!-- 8. STUDENT SUPPORT -->
+    <div class="handbook-section" id="support">
+        <h2>8. Student Support Services</h2>
+
+        <p>
+            Students may seek assistance from relevant university
+            offices depending on their needs.
+        </p>
+
+        <ul>
+            <li>Academic departments for academic guidance.</li>
+            <li>Finance offices for fee-related enquiries.</li>
+            <li>Library staff for learning resources.</li>
+            <li>ICT support for technical difficulties.</li>
+            <li>Student support services for personal and welfare concerns.</li>
+        </ul>
+    </div>
+
+    <!-- 9. GENERAL RESPONSIBILITIES -->
+    <div class="handbook-section" id="responsibilities">
+        <h2>9. General Student Responsibilities</h2>
+
+        <ul>
+            <li>Stay informed about university announcements.</li>
+            <li>Observe academic calendars and important deadlines.</li>
+            <li>Keep your student portal credentials confidential.</li>
+            <li>Use university resources responsibly.</li>
+            <li>Seek clarification whenever university procedures are unclear.</li>
+        </ul>
+    </div>
+
+    <!-- IMPORTANT NOTICE -->
+   
+
+    <!-- BACK LINK -->
+  <!-- HANDBOOK ACTIONS -->
+<div class="handbook-actions">
+
+    <button onclick="window.print()" class="print-button">
+        Download Handbook as PDF
+    </button>
+
+    <a href="index.html#resources" class="back-link">
+        ← Back to Student Resources
+    </a>
+
+</div>
+</div>
+
+</body>
+</html>

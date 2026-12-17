@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Academic Request Form | Student Portal</title>
+
+</head>
+<style>
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5F8F5;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* FORM CONTAINER */
+
+.form-container {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* HEADINGS */
+
+h1 {
+    color: #14532D;
+    margin-bottom: 10px;
+}
+
+.form-container > p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #14532D;
+    font-size: 19px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* LABELS */
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 7px;
+}
+
+/* INPUT FIELDS */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+/* FOCUS EFFECT */
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #27834A;
+    box-shadow: 0 0 4px rgba(39,131,74,0.3);
+}
+
+/* SUBMIT BUTTON */
+
+button {
+    width: 100%;
+    background: #14532D;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #27834A;
+}
+
+/* BACK LINK */
+
+.form-container > a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #14532D;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.form-container > a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+}
+
+</style>
+
+<body>
+
+    <div class="form-container">
+
+        <h1>Academic Request Form</h1>
+
+        <p>Submit an academic request to the university administration.</p>
+
+        <form id="academic-form">
+
+            <!-- STUDENT DETAILS -->
+
+            <h2>Student Details</h2>
+
+            <label for="student-name">Full Name</label>
+            <input type="text" id="student-name" name="student-name" required>
+
+            <label for="admission-number">Admission Number</label>
+            <input type="text" id="admission-number" name="admission-number" required>
+
+            <label for="course">Course</label>
+            <input type="text" id="course" name="course" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+
+            <!-- REQUEST DETAILS -->
+
+            <h2>Request Details</h2>
+
+            <label for="request-type">Type of Request</label>
+
+            <select id="request-type" name="request-type" required>
+
+                <option value="">Select request type</option>
+                <option value="Course Registration">Course Registration</option>
+                <option value="Unit Registration">Unit Registration</option>
+                <option value="Academic Results">Academic Results</option>
+                <option value="Special Consideration">Special Consideration</option>
+                <option value="Other">Other</option>
+
+            </select>
+
+            <label for="reason">Reason for Request</label>
+
+            <textarea
+                id="reason"
+                name="reason"
+                rows="5"
+                placeholder="Explain your request here..."
+                required>
+            </textarea>
+
+            <button type="submit">Submit Request</button>
+
+        </form>
+
+        <a href="student-forms.html">Back to Student Forms</a>
+
+    </div>
+
+</body>
+<script>
+
+const academicForm = document.getElementById("academic-form");
+
+academicForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    // GET STUDENT DETAILS
+    const studentName = document.getElementById("student-name").value;
+    const admissionNumber = document.getElementById("admission-number").value;
+    const course = document.getElementById("course").value;
+    const email = document.getElementById("email").value;
+    const requestType = document.getElementById("request-type").value;
+    const reason = document.getElementById("reason").value;
+
+    // GENERATE REFERENCE NUMBER
+    const referenceNumber = "REQ" + Date.now();
+
+    // CREATE REQUEST OBJECT
+    const request = {
+        referenceNumber: referenceNumber,
+        studentName: studentName,
+        admissionNumber: admissionNumber,
+        course: course,
+        email: email,
+        requestType: requestType,
+        reason: reason,
+        status: "Pending",
+        dateSubmitted: new Date().toLocaleString()
+    };
+
+    // GET EXISTING REQUESTS
+    let requests = JSON.parse(localStorage.getItem("academicRequests")) || [];
+
+    // ADD NEW REQUEST
+    requests.push(request);
+
+    // SAVE REQUESTS
+    localStorage.setItem("academicRequests", JSON.stringify(requests));
+
+    // CONFIRM SUBMISSION
+    alert(
+        "Request saved successfully!\n\n" +
+        "Reference Number: " + referenceNumber + "\n" +
+        "Status: Pending"
+    );
+
+    // CLEAR FORM
+    academicForm.reset();
+
+});
+
+</script>
+
+</html>

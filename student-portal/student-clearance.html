@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Clearance Form</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #F5F8F5;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        .form-container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            color: #14532D;
+            margin-bottom: 10px;
+        }
+
+        .intro {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        textarea {
+            min-height: 110px;
+            resize: vertical;
+        }
+
+        button {
+            background: #14532D;
+            color: white;
+            border: none;
+            padding: 13px 22px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #27834A;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #14532D;
+            text-decoration: none;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+
+        <h1>Student Clearance Form</h1>
+
+        <p class="intro">
+            Complete this form to initiate your student
+            clearance process. Provide accurate details
+            to help the relevant departments review your request.
+        </p>
+
+        <form id="clearance-form">
+
+            <label for="student-name">Full Name</label>
+            <input type="text" id="student-name" required>
+
+            <label for="admission-number">Admission Number</label>
+            <input type="text" id="admission-number" required>
+
+            <label for="course">Course</label>
+            <input type="text" id="course" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required>
+
+            <label for="clearance-type">Clearance Type</label>
+            <select id="clearance-type" required>
+                <option value="">Select Clearance Type</option>
+                <option>Graduation Clearance</option>
+                <option>Withdrawal Clearance</option>
+                <option>Completion of Studies</option>
+                <option>Other</option>
+            </select>
+
+            <label for="departments">Department Requiring Clearance</label>
+            <select id="departments" required>
+                <option value="">Select Department</option>
+                <option>Finance Department</option>
+                <option>Library</option>
+                <option>Hostel Department</option>
+                <option>Academic Department</option>
+                <option>ICT Department</option>
+                <option>All Departments</option>
+            </select>
+
+            <label for="reason">Additional Information</label>
+            <textarea id="reason"
+                      placeholder="Provide any additional information..."></textarea>
+
+            <button type="submit">Submit Clearance Request</button>
+
+        </form>
+
+        <a href="student-forms.html" class="back-link">
+            ← Back to Student Forms
+        </a>
+
+    </div>
+    <script>
+const clearanceForm = document.getElementById("clearance-form");
+
+clearanceForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const clearance = {
+        referenceNumber: "CLR" + Date.now(),
+        studentName: document.getElementById("student-name").value,
+        admissionNumber: document.getElementById("admission-number").value,
+        course: document.getElementById("course").value,
+        email: document.getElementById("email").value,
+        clearanceType: document.getElementById("clearance-type").value,
+        department: document.getElementById("departments").value,
+        additionalInformation: document.getElementById("reason").value,
+        status: "Pending",
+        dateSubmitted: new Date().toLocaleString()
+    };
+
+    let requests = JSON.parse(localStorage.getItem("clearanceRequests")) || [];
+
+    requests.push(clearance);
+
+    localStorage.setItem("clearanceRequests", JSON.stringify(requests));
+
+    alert(
+        "Clearance request submitted successfully!\n\n" +
+        "Reference Number: " + clearance.referenceNumber +
+        "\nStatus: Pending"
+    );
+
+    clearanceForm.reset();
+});
+</script>
+
+</body>
+</html>

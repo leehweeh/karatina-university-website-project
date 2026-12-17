@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portal | Karatina University</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="portal-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+<div class="logo">
+    <img src="../Assets/Logos/karatina-logo.png" alt="Karatina University Logo">
+
+    <h2>KARATINA UNIVERSITY</h2>
+
+    <p>Student Portal</p>
+</div>
+
+         
+<nav class="navigation">
+    <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#academics" class="nav-link">Academics</a></li>
+        <li><a href="#finance" class="nav-link">Finance</a></li>
+        <li><a href="#library" class="nav-link">Library</a></li>
+        <li><a href="#news" class="nav-link">News</a></li>
+        <li><a href="#resources" class="nav-link">Resources</a></li>
+        <li><a href="#students" class="nav-link">Students</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#" id="logout-button" class="nav-link">Logout</a></li>
+    </ul>
+</nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content" id="home">
+
+            <!-- TOP NAVIGATION -->
+            <header class="topbar">
+
+                <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Toggle sidebar"
+                    aria-expanded="true">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+                <div>
+                    <h2>Student Dashboard</h2>
+                    <p>Welcome to your student portal</p>
+                </div>
+
+                <div class="student-profile">
+                    <span>Student</span>
+                </div>
+
+            </header>
+
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome-section">
+
+                <h1>
+                    Welcome Back,
+                    <span id="student-name">Student</span>!
+                </h1>
+
+                <p>Here is an overview of your academic activities.</p>
+
+            </section>
+
+
+            <!-- DASHBOARD SUMMARY CARDS -->
+            <section class="dashboard-cards">
+
+                <div class="card">
+                    <h3>My Units</h3>
+                    <p>6</p>
+                    <span>Registered Units</span>
+                </div>
+
+                <div class="card">
+                    <h3>Fee Balance</h3>
+                    <p>KSh 12,500</p>
+                    <span>Outstanding Balance</span>
+                </div>
+
+                <div class="card">
+                    <h3>Notifications</h3>
+                    <p>4</p>
+                    <span>Unread Messages</span>
+                </div>
+
+            </section>
+
+
+            <!-- STUDENT PROFILE, ANNOUNCEMENTS AND EVENTS -->
+            <section class="dashboard-details">
+
+                <!-- STUDENT PROFILE -->
+                <div class="profile-card">
+
+                    <div class="profile-heading">
+                        <h2>Student Profile</h2>
+                    </div>
+
+                    <div class="profile-info">
+
+                        <div class="profile-avatar">
+                            JK
+                        </div>
+
+                        <h3>John Kamau</h3>
+
+                        <p>Bachelor of Information Technology</p>
+
+                        <div class="student-details">
+
+                            <p><strong>Admission No:</strong> P100/1234/2025</p>
+
+                            <p><strong>Year of Study:</strong> Year 2</p>
+
+                            <p><strong>Status:</strong> Active</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ANNOUNCEMENTS -->
+                <div class="announcements-card">
+
+                    <h2>Recent Announcements</h2>
+
+                    <div class="announcement">
+
+                        <h4>Course Registration</h4>
+
+                        <p>
+                            Students are reminded to complete unit registration.
+                        </p>
+
+                        <span>Academic Notice</span>
+
+                    </div>
+
+                    <div class="announcement">
+
+                        <h4>Examination Timetable</h4>
+
+                        <p>
+                            The examination timetable will be available soon.
+                        </p>
+
+                        <span>Examination Notice</span>
+
+                    </div>
+
+                    <div class="announcement">
+
+                        <h4>Library Updates</h4>
+
+                        <p>
+                            New learning materials are available in the library.
+                        </p>
+
+                        <span>Library Notice</span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- UPCOMING EVENTS -->
+                <div class="events-card">
+
+                    <h2>Upcoming Events</h2>
+
+                    <div class="event">
+
+                        <div class="event-date">
+                            <strong>10</strong>
+                            <span>DEC</span>
+                        </div>
+
+                        <div>
+                            <h4>Unit Registration Deadline</h4>
+                            <p>Academic Office</p>
+                        </div>
+
+                    </div>
+
+                    <div class="event">
+
+                        <div class="event-date">
+                            <strong>15</strong>
+                            <span>DEC</span>
+                        </div>
+
+                        <div>
+                            <h4>Examination Preparation</h4>
+                            <p>Academic Department</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ACADEMICS SECTION -->
+            <section class="academics-section" id="academics">
+
+                <div class="section-heading">
+
+                    <h1>My Academics</h1>
+
+                    <p>
+                        View your academic information and registered units.
+                    </p>
+
+                </div>
+
+
+                <!-- ACADEMIC SUMMARY -->
+                <div class="academic-summary">
+
+                    <div class="academic-card">
+
+                        <h3>Course</h3>
+
+                        <p>Bachelor of Information Technology</p>
+
+                    </div>
+
+                    <div class="academic-card">
+
+                        <h3>Year of Study</h3>
+
+                        <p>Year 2</p>
+
+                    </div>
+
+                    <div class="academic-card">
+
+                        <h3>Academic Status</h3>
+
+                        <p>Active</p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- REGISTERED UNITS -->
+                <div class="units-card">
+
+                    <h2>My Registered Units</h2>
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Unit Code</th>
+                                <th>Unit Name</th>
+                                <th>Semester</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>COM210</td>
+                                <td>Structured Programming</td>
+                                <td>Semester 1</td>
+                            </tr>
+
+                            <tr>
+                                <td>COM213</td>
+                                <td>Database Systems</td>
+                                <td>Semester 1</td>
+                            </tr>
+
+                            <tr>
+                                <td>COM215</td>
+                                <td>Data Structures and Algorithms</td>
+                                <td>Semester 1</td>
+                            </tr>
+                            <tr>
+                                <td>COM211</td>
+                                <td>Internet technologies</td>
+                                <td>Semester 1</td>
+                            </tr>
+                             <tr>
+                                <td>BIT 216</td>
+                                <td>Introduction to Networking</td>
+                                <td>Semester 1</td>
+                            </tr>
+                              <tr>
+                                <td>BIT 217</td>
+                                <td>Operating Systems</td>
+                                <td>Semester 1</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+            <!-- FINANCE SECTION -->
+<section class="finance-section" id="finance">
+
+    <div class="section-heading">
+        <h1>Student Finance</h1>
+        <p>View your fee statement and payment information.</p>
+    </div>
+
+    <!-- FEE SUMMARY -->
+    <div class="finance-summary">
+
+        <div class="finance-card">
+            <h3>Total Fees</h3>
+            <p>KSh 85,000</p>
+            <span>Current academic year</span>
+        </div>
+
+        <div class="finance-card">
+            <h3>Amount Paid</h3>
+            <p>KSh 72,500</p>
+            <span>Payments received</span>
+        </div>
+
+        <div class="finance-card balance-card">
+            <h3>Outstanding Balance</h3>
+            <p>KSh 12,500</p>
+            <span>Amount remaining</span>
+        </div>
+
+    </div>
+
+    <!-- FEE PAYMENT PROGRESS -->
+    <div class="payment-progress-card">
+
+        <h2>Fee Payment Progress</h2>
+
+        <div class="progress-info">
+            <span>Fees paid</span>
+            <strong>85.3%</strong>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill"></div>
+        </div>
+
+        <p>KSh 72,500 paid out of KSh 85,000.</p>
+
+    </div>
+
+    <!-- PAYMENT HISTORY -->
+    <div class="payment-history-card">
+
+        <h2>Payment History</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Reference</th>
+                    <th>Payment Method</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>05/09/2026</td>
+                    <td>PAY001</td>
+                    <td>M-Pesa</td>
+                    <td>KSh 30,000</td>
+                </tr>
+
+                <tr>
+                    <td>15/09/2026</td>
+                    <td>PAY002</td>
+                    <td>Bank</td>
+                    <td>KSh 25,000</td>
+                </tr>
+
+                <tr>
+                    <td>10/10/2026</td>
+                    <td>PAY003</td>
+                    <td>M-Pesa</td>
+                    <td>KSh 17,500</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <button type="button" id="download-statement">
+            Download Fee Statement
+        </button>
+
+        <p id="finance-message"></p>
+
+    </div>
+
+</section>
+<!-- LIBRARY SECTION -->
+<section class="library-section" id="library">
+
+    <div class="section-heading">
+        <h1>University Library</h1>
+        <p>Explore books, journals and digital learning resources.</p>
+    </div>
+
+    <!-- LIBRARY OVERVIEW -->
+    <div class="library-overview">
+
+        <div class="library-card">
+            <h3>Digital Books</h3>
+            <p>250+</p>
+            <span>Available e-books</span>
+        </div>
+
+        <div class="library-card">
+            <h3>Research Journals</h3>
+            <p>120+</p>
+            <span>Academic publications</span>
+        </div>
+
+        <div class="library-card">
+            <h3>Study Resources</h3>
+            <p>80+</p>
+            <span>Learning materials</span>
+        </div>
+
+    </div>
+
+    <!-- LIBRARY SEARCH -->
+    <div class="library-search-card">
+
+        <h2>Find Learning Materials</h2>
+
+        <input
+            type="search"
+            id="library-search"
+            placeholder="Search books, journals or resources..."
+        >
+
+    </div>
+
+    <!-- LIBRARY RESOURCES -->
+    <div class="library-resources">
+
+        <h2>Available Resources</h2>
+
+        <div class="resource-list">
+
+            <div class="resource-item">
+
+                <div class="resource-icon">📘</div>
+
+                <div class="resource-info">
+                    <h3>Introduction to Programming</h3>
+                    <p>Category: Programming</p>
+                    <span>Digital Book</span>
+                </div>
+
+<a href="programming.html" class="resource-button">
+    View Resource
+</a>
+
+            </div>
+
+            <div class="resource-item">
+
+                <div class="resource-icon">📗</div>
+
+                <div class="resource-info">
+                    <h3>Database Management Systems</h3>
+                    <p>Category: Database Systems</p>
+                    <span>Digital Book</span>
+                </div>
+
+               <a href="database.html" class="resource-button">
+    View Resource
+</a>
+
+            </div>
+
+            <div class="resource-item">
+
+                <div class="resource-icon">📙</div>
+
+                <div class="resource-info">
+                    <h3>Computer Networks and Security</h3>
+                    <p>Category: Networking</p>
+                    <span>Study Material</span>
+                </div>
+
+               <a href="networking.html" class="resource-button">
+    View Resource
+</a>
+
+            </div>
+
+            <div class="resource-item">
+
+                <div class="resource-icon">📕</div>
+
+                <div class="resource-info">
+                    <h3>Artificial Intelligence Research</h3>
+                    <p>Category: Research</p>
+                    <span>Research Journal</span>
+                </div>
+
+                <a href="ai-research.html" class="resource-button">
+    View Resource
+</a>
+
+            </div>
+
+        </div>
+
+        <p id="library-message"></p>
+
+    </div>
+
+    <!-- LIBRARY HOURS -->
+    <div class="library-hours">
+
+        <h2>Library Opening Hours</h2>
+
+        <div class="hours-row">
+            <span>Monday - Friday</span>
+            <strong>8:00 AM - 8:00 PM</strong>
+        </div>
+
+        <div class="hours-row">
+            <span>Saturday</span>
+            <strong>9:00 AM - 5:00 PM</strong>
+        </div>
+
+        <div class="hours-row">
+            <span>Sunday</span>
+            <strong>Closed</strong>
+        </div>
+
+    </div>
+
+</section>
+<!-- NEWS AND ANNOUNCEMENTS SECTION -->
+<section class="news-section" id="news">
+
+    <div class="section-heading">
+        <h1>News and Announcements</h1>
+        <p>Stay updated with the latest university information.</p>
+    </div>
+
+    <div class="news-container">
+
+        <div class="news-card">
+            <span class="news-category">Academic Notice</span>
+
+            <h2>Course Registration</h2>
+
+            <p>
+                Students are reminded to complete their course
+                and unit registration before the deadline.
+            </p>
+
+            <small>Posted: 2 December 2026</small>
+        </div>
+
+        <div class="news-card">
+            <span class="news-category">Examination</span>
+
+            <h2>Examination Timetable</h2>
+
+            <p>
+                Students should regularly check the portal
+                for updates on the upcoming examination timetable.
+            </p>
+
+            <small>Posted: 1 December 2026</small>
+        </div>
+
+        <div class="news-card">
+            <span class="news-category">Library Update</span>
+
+            <h2>New Digital Learning Materials</h2>
+
+            <p>
+                Additional digital books and academic resources
+                are now available through the university library.
+            </p>
+
+            <small>Posted: 28 November 2026</small>
+        </div>
+
+    </div>
+
+</section>
+<!-- RESOURCES SECTION -->
+<section class="resources-section" id="resources">
+
+    <div class="section-heading">
+        <h1>Student Resources</h1>
+        <p>Access important university documents and student information.</p>
+    </div>
+
+    <div class="resources-container">
+
+       <a href="handbook.html" class="resource-card"
+   style="display:block; text-decoration:none; color:inherit;">
+
+    <div class="resource-icon">📖</div>
+
+    <h2>Student Handbook</h2>
+
+    <p>
+        Important university rules, regulations and
+        guidelines for students.
+    </p>
+
+    <span>University Guidelines</span>
+
+</a>
+
+        <a href="academic-calendar.html" class="resource-card">
+
+    <div class="resource-icon">📅</div>
+
+    <h2>Academic Calendar</h2>
+
+    <p>
+        View important academic dates, semester schedules
+        and university activities.
+    </p>
+
+    <span>Academic Information</span>
+
+</a>
+<a href="examination-guidelines.html" class="resource-card">
+
+    <div class="resource-icon">📝</div>
+    <h2>Examination Guidelines</h2>
+    <p>
+        Find examination rules, procedures and
+        student assessment guidelines.
+    </p>
+    <span>Examination Information</span>
+
+</a>
+
+       <a href="university-policies.html" class="resource-card">
+
+    <div class="resource-icon">📋</div>
+    <h2>University Policies</h2>
+    <p>
+        Access important policies governing
+        university operations and student conduct.
+    </p>
+    <span>University Policies</span>
+
+</a>
+
+        <a href="student-forms.html" class="resource-card">
+
+    <div class="resource-icon">📄</div>
+    <h2>Student Forms</h2>
+    <p>
+        Find forms for academic requests,
+        student services and administrative procedures.
+    </p>
+    <span>Administrative Documents</span>
+
+</a>
+
+    </div>
+
+</section>
+<!-- STUDENTS SECTION -->
+<section class="students-section" id="students">
+
+    <div class="section-heading">
+        <h1>Student Information</h1>
+        <p>View your personal details and academic results.</p>
+    </div>
+
+    <!-- STUDENT PROFILE -->
+    <div class="student-info-card">
+
+        <h2>My Profile</h2>
+
+        <div class="student-details">
+            <p><strong>Full Name:</strong> John Kamau</p>
+            <p><strong>Admission Number:</strong> P100/1234/2025</p>
+            <p><strong>Course:</strong> Bachelor of Information Technology</p>
+            <p><strong>Year of Study:</strong> Year 2</p>
+            <p><strong>Academic Status:</strong> Active</p>
+        </div>
+
+    </div>
+
+    <!-- EXAMINATION RESULTS -->
+    <div class="results-card">
+
+        <h2>My Examination Results</h2>
+        <p>View your academic performance across semesters.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Semester</th>
+                    <th>Unit Code</th>
+                    <th>Unit Name</th>
+                    <th>Marks (%)</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Year 2 - Sem 1</td>
+                    <td>COM215</td>
+                    <td>Internet technologies</td>
+                    <td>65</td>
+                    <td>B</td>
+                </tr>
+
+                <tr>
+                    <td>Year 2 - Sem 1</td>
+                    <td>BIT217</td>
+                    <td>Operating Systems</td>
+                    <td>68</td>
+                    <td>B</td>
+                </tr>
+
+                <tr>
+                    <td>Year 2 - Sem 1</td>
+                    <td>BIT216</td>
+                    <td>Introduction to Networking</td>
+                    <td>75</td>
+                    <td>A</td>
+                </tr>
+
+                <tr>
+                    <td>Year 2 - Sem 1</td>
+                    <td>COM210</td>
+                    <td>Structured Programming</td>
+                    <td>68</td>
+                    <td>B</td>
+                </tr>
+
+                <tr>
+                    <td>Year 2 - Sem 1</td>
+                    <td>COM213</td>
+                    <td>Database Systems</td>
+                    <td>60</td>
+                    <td>B</td>
+                </tr>
+
+                <tr>
+                    <td>Year 2 - Sem 1</td>
+                    <td>COM215</td>
+                    <td>Data Structures and Algorithms</td>
+                    <td>55</td>
+                    <td>C</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</section>
+<!-- ABOUT SECTION -->
+<section class="about-section" id="about">
+
+    <div class="section-heading">
+        <h1>About Student Portal</h1>
+        <p>Learn more about the university and its student services.</p>
+    </div>
+
+    <!-- ABOUT THE UNIVERSITY -->
+    <div class="about-card">
+        <h2>About Karatina University</h2>
+
+        <p>
+            Karatina University is a public university in Kenya
+            committed to providing quality higher education,
+            research and innovation.
+        </p>
+
+        <p>
+            The university aims to develop knowledgeable,
+            skilled and responsible graduates who can contribute
+            positively to society.
+        </p>
+    </div>
+
+    <!-- ABOUT THE PORTAL -->
+    <div class="about-card">
+        <h2>About the Student Portal</h2>
+
+        <p>
+            The Student Portal provides students with convenient
+            access to important academic and administrative services.
+        </p>
+
+        <ul>
+            <li>Access academic information and registered units.</li>
+            <li>View examination results.</li>
+            <li>Check fee statements and payment information.</li>
+            <li>Access learning resources and university announcements.</li>
+            <li>Submit academic requests and track their status.</li>
+        </ul>
+    </div>
+
+    <!-- STUDENT SUPPORT -->
+    <div class="about-card">
+        <h2>Student Support</h2>
+
+        <p>
+            Students who need assistance with academic or
+            administrative matters should contact the relevant
+            university department.
+        </p>
+
+        <p>
+            For portal-related assistance, contact the university's
+            ICT support department.
+        </p>
+    </div>
+
+</section>
+</main>
+
+
+
+<!-- BACK TO TOP BUTTON -->
+<button id="back-to-top" title="Back to Top">↑</button>
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>

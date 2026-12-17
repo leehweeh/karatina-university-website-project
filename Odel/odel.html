@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ODEL Student Portal | Karatina University</title>
+
+    <style>
+
+        /* GENERAL STYLING */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #F5F8F5;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: #14532D;
+            color: white;
+            padding: 18px 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logoimage {
+            width: 80px;
+            height: auto;
+            background: white;
+            padding: 5px;
+        }
+
+        .header-left,
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        header h2 {
+            font-size: 21px;
+        }
+
+        header p {
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        .profile-pic {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #4ADE80;
+        }
+
+        /* HAMBURGER BUTTON */
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+            font-size: 25px;
+            padding: 4px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .menu-toggle:hover {
+            background: #267A45;
+        }
+
+        /* MAIN CONTAINER */
+        .container {
+            display: flex;
+            min-height: calc(100vh - 86px);
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 250px;
+            background: #14532D;
+            padding: 25px 15px;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .sidebar h3 {
+            margin-bottom: 25px;
+            padding-left: 10px;
+        }
+
+        .sidebar a {
+            margin-bottom: 8px;
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 14px 12px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .sidebar a:hover,
+        .sidebar a.active {
+            background: #267A45;
+        }
+
+        /* MAIN CONTENT */
+        .main-content {
+            flex: 1;
+            padding: 30px;
+            min-width: 0;
+        }
+
+        .welcome {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .welcome h1 {
+            color: #14532D;
+            margin-bottom: 10px;
+        }
+
+        .welcome p {
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+
+        /* DASHBOARD CARDS */
+        .dashboard-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #14532D;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            line-height: 1.5;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 15px;
+            color: #14532D;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .card a:hover {
+            color: #267A45;
+        }
+
+        /* PAGE SECTIONS */
+        .pagesection {
+            display: none;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .pagesection h2 {
+            color: #14532D;
+            margin-bottom: 15px;
+        }
+
+        .pagesection p {
+            margin: 12px 0;
+            line-height: 1.6;
+        }
+
+        .pagesection ul {
+            padding-left: 22px;
+        }
+
+        .pagesection li {
+            margin: 12px 0;
+        }
+
+        .pagesection a {
+            color: #14532D;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+        @media (max-width: 700px) {
+
+            header {
+                padding: 15px;
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            header h2 {
+                font-size: 16px;
+            }
+
+            .logoimage {
+                width: 60px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            /* HIDE SIDEBAR BY DEFAULT ON MOBILE */
+            .sidebar {
+                display: none;
+                width: 100%;
+                padding: 12px;
+            }
+
+            /* SHOW SIDEBAR WHEN MENU IS OPEN */
+            .sidebar.open {
+                display: block;
+            }
+
+            .sidebar h3 {
+                margin-bottom: 12px;
+            }
+
+            .sidebar a {
+                padding: 10px;
+                margin-bottom: 5px;
+                font-size: 13px;
+            }
+
+            .main-content {
+                padding: 15px;
+            }
+
+            .dashboard-cards {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="header-left">
+
+            <img src="../Assets/Logos/karatina-logo.png"
+                 class="logoimage"
+                 alt="Karatina University Logo">
+
+            <div>
+                <h2>KARATINA UNIVERSITY</h2>
+                <p>ODEL</p>
+            </div>
+
+        </div>
+
+        <div class="header-right">
+
+            <!-- HAMBURGER BUTTON -->
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    onclick="toggleMenu()"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <img class="profile-pic"
+                 src="1324832.png"
+                 alt="Student Profile">
+
+            <span>STUDENT PORTAL</span>
+
+        </div>
+
+    </header>
+
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <h3>STUDENT MENU</h3>
+
+            <a href="#" class="active"
+               onclick="showPage('dashboard', this); return false;">
+                Dashboard
+            </a>
+
+            <a href="#"
+               onclick="showPage('courses', this); return false;">
+                My Courses
+            </a>
+
+            <a href="#"
+               onclick="showPage('materials', this); return false;">
+                Learning Materials
+            </a>
+
+            <a href="#"
+               onclick="showPage('assignments', this); return false;">
+                Assignments
+            </a>
+
+            <a href="#"
+               onclick="showPage('classes', this); return false;">
+                Online Classes
+            </a>
+
+            <a href="#"
+               onclick="showPage('profile', this); return false;">
+                My Profile
+            </a>
+
+            <a href="#" onclick="logout(); return false;">
+                Logout
+            </a>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+
+            <!-- DASHBOARD -->
+            <section id="dashboard" class="pagesection" style="display: block;">
+
+                <div class="welcome">
+
+                    <h1>Welcome Stephen M</h1>
+
+                    <p>
+                        Registration Number:
+                        <strong id="studentReg"></strong>
+                    </p>
+
+                    <p>
+                        Access your courses, learning materials,
+                        assignments and online classes right here.
+                    </p>
+
+                </div>
+
+
+                <div class="dashboard-cards">
+
+                    <div class="card">
+                        <h3>My Courses</h3>
+                        <p>View your registered courses.</p>
+
+                        <a href="#" onclick="showPage('courses'); return false;">
+                            View Courses
+                        </a>
+                    </div>
+
+
+                    <div class="card">
+                        <h3>Learning Materials</h3>
+                        <p>Access notes, PDFs and course resources.</p>
+
+                        <a href="#" onclick="showPage('materials'); return false;">
+                            View Materials
+                        </a>
+                    </div>
+
+
+                    <div class="card">
+                        <h3>Assignments</h3>
+                        <p>View and manage your assignments.</p>
+
+                        <a href="#" onclick="showPage('assignments'); return false;">
+                            View Assignments
+                        </a>
+                    </div>
+
+
+                    <div class="card">
+                        <h3>Online Classes</h3>
+                        <p>Access your virtual learning sessions.</p>
+
+                        <a href="#" onclick="showPage('classes'); return false;">
+                            Join Classes
+                        </a>
+                    </div>
+
+
+                    <div class="card">
+                        <h3>My Profile</h3>
+                        <p>View your personal information.</p>
+
+                        <a href="#" onclick="showPage('profile'); return false;">
+                            View Profile
+                        </a>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MY COURSES -->
+            <section id="courses" class="pagesection">
+
+                <h2>My Courses</h2>
+
+                <p>Your registered courses will appear here.</p>
+
+                <ul>
+                    <li>Introduction to Networking</li>
+                    <li>Data Structures and Algorithms</li>
+                    <li>Database Systems</li>
+                    <li>Systems Software and Operating Systems</li>
+                    <li>Structured Programming</li>
+                </ul>
+
+            </section>
+
+
+            <!-- LEARNING MATERIALS -->
+            <section id="materials" class="pagesection">
+
+                <h2>Learning Materials</h2>
+
+                <p>Access your course notes and resources.</p>
+
+                <ul>
+                    <li>Networking Notes</li>
+                    <li>Data Structures and Algorithms Notes</li>
+                    <li>Database Systems Notes</li>
+                    <li>Systems Software and Operating Systems Notes</li>
+                    <li>Structured Programming Notes</li>
+                </ul>
+
+            </section>
+
+
+            <!-- ASSIGNMENTS -->
+            <section id="assignments" class="pagesection">
+
+                <h2>Assignments</h2>
+
+                <p>Check your pending assignments and deadlines.</p>
+
+                <ul>
+                    <li>Networking Assignment</li>
+                    <li>Data Structures and Algorithms Assignment</li>
+                    <li>Database Systems Assignment</li>
+                    <li>Systems Software and Operating Systems Assignment</li>
+                    <li>Structured Programming Assignment</li>
+                </ul>
+
+            </section>
+
+
+            <!-- ONLINE CLASSES -->
+            <section id="classes" class="pagesection">
+
+                <h2>Online Classes</h2>
+
+                <p>Join your online classes.</p>
+
+                <p>No online class links have been added yet.</p>
+
+            </section>
+
+
+            <!-- PROFILE -->
+            <section id="profile" class="pagesection">
+
+                <h2>My Profile</h2>
+
+                <p>
+                    Registration Number:
+                    <strong id="profileReg"></strong>
+                </p>
+
+                <p>University: Karatina University</p>
+
+                <p>Account Type: Student</p>
+
+            </section>
+
+
+        </main>
+
+    </div>
+    
+
+
+    <script>
+
+        // PROTECT THE DASHBOARD
+        if (sessionStorage.getItem("odelLoggedin") !== "true") {
+
+            window.location.href = "login.html";
+
+        }
+
+
+        // DISPLAY STUDENT REGISTRATION NUMBER
+        let reg = sessionStorage.getItem("studentReg") || "";
+
+        document.getElementById("studentReg").innerText = reg;
+
+        document.getElementById("profileReg").innerText = reg;
+
+
+        // HAMBURGER MENU
+        function toggleMenu() {
+
+            const sidebar = document.getElementById("sidebar");
+
+            const menuButton = document.getElementById("menu-toggle");
+
+            sidebar.classList.toggle("open");
+
+            const isOpen = sidebar.classList.contains("open");
+
+            menuButton.setAttribute("aria-expanded", isOpen);
+
+        }
+
+
+        // NAVIGATION BETWEEN DASHBOARD SECTIONS
+        function showPage(page, clickedLink) {
+
+            document.querySelectorAll(".main-content .pagesection")
+                .forEach(section => {
+                    section.style.display = "none";
+                });
+
+            document.getElementById(page).style.display = "block";
+
+
+            // REMOVE ACTIVE CLASS FROM ALL SIDEBAR LINKS
+            document.querySelectorAll(".sidebar a")
+                .forEach(link => {
+                    link.classList.remove("active");
+                });
+
+
+            // HIGHLIGHT SELECTED SIDEBAR LINK
+            if (clickedLink) {
+
+                clickedLink.classList.add("active");
+
+            } else {
+
+                document.querySelectorAll(".sidebar a")
+                    .forEach(link => {
+
+                        if (link.getAttribute("onclick")?.includes(page)) {
+                            link.classList.add("active");
+                        }
+
+                    });
+
+            }
+
+
+            // CLOSE SIDEBAR AFTER SELECTING A PAGE ON MOBILE
+            if (window.innerWidth <= 700) {
+
+                document.getElementById("sidebar").classList.remove("open");
+
+                document.getElementById("menu-toggle")
+                    .setAttribute("aria-expanded", "false");
+
+            }
+
+        }
+
+
+        // LOGOUT
+        function logout() {
+
+            sessionStorage.removeItem("odelLoggedin");
+
+            sessionStorage.removeItem("studentReg");
+
+            window.location.href = "login.html";
+
+        }
+        
+
+    </script>
+
+</body>
+
+</html>

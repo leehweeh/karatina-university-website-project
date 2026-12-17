@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apply Now | Karatina University</title>
+
+    <link rel="stylesheet" href="apply-now.css">
+</head>
+
+<body>
+
+    <!-- UNIVERSITY HEADER -->
+    <header class="main-header">
+
+        <div class="university-brand">
+
+            <img src="../Assets/Logos/karatina-logo.png"
+                 alt="Karatina University Logo">
+
+            <div>
+                <h1>KARATINA UNIVERSITY</h1>
+                <p>Inspiring Innovation and Leadership</p>
+            </div>
+
+        </div>
+
+        <!-- HAMBURGER BUTTON -->
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-navigation">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <!-- NAVIGATION -->
+        <nav class="navigation" id="main-navigation">
+
+            <a href="../homepage.html">Home</a>
+            <a href="#admission-process">Admission Process</a>
+            <a href="#requirements">Requirements</a>
+            <a href="#application" class="apply-link">Apply Now</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h2>Start Your Academic Journey With Us</h2>
+
+            <p>
+                Take the next step towards achieving your academic
+                and professional goals at Karatina University.
+            </p>
+
+            <a href="#application" class="hero-button">
+                Start Application
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="intro-section">
+
+        <h2>Welcome to Karatina University Admissions</h2>
+
+        <p>
+            Karatina University welcomes prospective students
+            interested in pursuing higher education. Explore
+            your study options and follow the application process
+            to begin your journey.
+        </p>
+
+    </section>
+
+
+    <!-- ADMISSION PROCESS -->
+    <section class="process-section" id="admission-process">
+
+        <h2>How to Apply</h2>
+
+        <div class="process-container">
+
+            <div class="process-card">
+                <h3>01. Explore Programmes</h3>
+                <p>
+                    Identify the programme you are interested
+                    in pursuing.
+                </p>
+            </div>
+
+            <div class="process-card">
+                <h3>02. Check Requirements</h3>
+                <p>
+                    Review the entry requirements for your
+                    preferred programme.
+                </p>
+            </div>
+
+            <div class="process-card">
+                <h3>03. Complete Application</h3>
+                <p>
+                    Provide the required personal and academic
+                    information in the application form.
+                </p>
+            </div>
+
+            <div class="process-card">
+                <h3>04. Await Feedback</h3>
+                <p>
+                    Follow the official university admissions
+                    process for application feedback.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- REQUIREMENTS -->
+    <section class="requirements-section" id="requirements">
+
+        <h2>Before You Apply</h2>
+
+        <p>
+            Before submitting an application, prospective students
+            should:
+        </p>
+
+        <ul>
+            <li>Identify their preferred academic programme.</li>
+            <li>Check the official entry requirements.</li>
+            <li>Prepare their academic certificates and results.</li>
+            <li>Provide accurate personal contact information.</li>
+            <li>Confirm the official application deadlines and fees.</li>
+        </ul>
+
+        <p class="notice">
+            Note: Entry requirements, application deadlines and
+            fees should be confirmed through the official
+            Karatina University admissions office.
+        </p>
+
+    </section>
+
+
+    <!-- APPLICATION FORM -->
+    <section class="application-section" id="application">
+
+        <h2>Online Application Form</h2>
+
+        <p>
+            Complete the form below to provide your application
+            details.
+        </p>
+
+        <form id="application-form">
+
+            <div class="form-group">
+                <label for="full-name">Full Name</label>
+
+                <input
+                    type="text"
+                    id="full-name"
+                    placeholder="Enter your full name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email address"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Enter your phone number"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="county">County</label>
+
+                <input
+                    type="text"
+                    id="county"
+                    placeholder="Enter your county"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="qualification">Highest Academic Qualification</label>
+
+                <select id="qualification" required>
+                    <option value="">Select qualification</option>
+                    <option value="KCSE">KCSE</option>
+                    <option value="Diploma">Diploma</option>
+                    <option value="Certificate">Certificate</option>
+                    <option value="Degree">Degree</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="programme">Preferred Programme</label>
+
+                <input
+                    type="text"
+                    id="programme"
+                    placeholder="Enter your preferred programme"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="study-mode">Preferred Study Mode</label>
+
+                <select id="study-mode" required>
+                    <option value="">Select study mode</option>
+                    <option value="Full-time">Full-time</option>
+                    <option value="Part-time">Part-time</option>
+                    <option value="Distance Learning">Distance Learning</option>
+                </select>
+            </div>
+
+            <div class="form-group checkbox-group">
+
+                <input
+                    type="checkbox"
+                    id="confirm-details"
+                    required
+                >
+
+                <label for="confirm-details">
+                    I confirm that the information provided is accurate.
+                </label>
+
+            </div>
+
+            <button type="submit">Submit Application</button>
+
+            <p id="application-message"></p>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            &copy; 2026 Karatina University.
+            All Rights Reserved.
+        </p>
+
+        <p>Inspiring Innovation and Leadership</p>
+
+    </footer>
+        <!-- BACK TO TOP BUTTON -->
+    <button id="back-to-top" title="Back to Top">↑</button>
+  <script src="apply-now.js"></script>
+
+</body>
+</html>

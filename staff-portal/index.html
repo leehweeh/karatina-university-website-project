@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Staff Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+       <div class="sidebar-header">
+
+    <img src="../Assets/Logos/karatina-logo.png" alt="Karatina University Logo">
+
+    <h2>Staff Portal</h2>
+
+    <p>University Management</p>
+
+</div>
+
+        <nav class="sidebar-menu">
+
+            <a href="#home" class="active">Home</a>
+            <a href="#profile">Staff Profile</a>
+            <a href="#students">Student Management</a>
+            <a href="#academics">Academic Management</a>
+            <a href="#examinations">Examination Management</a>
+            <a href="#attendance">Attendance Management</a>
+            <a href="#leave">Leave Applications</a>
+            <a href="#announcements">Announcements</a>
+            <a href="#reports">Reports</a>
+
+            <a href="#" id="logout-button">Logout</a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP HEADER -->
+        <header class="top-header">
+
+            <button id="menu-toggle">☰</button>
+
+            <h2>Staff Dashboard</h2>
+
+            <p>Welcome back, <span id="staff-name">Staff Member</span></p>
+
+        </header>
+
+
+        <!-- HOME SECTION -->
+        <section id="home" class="dashboard-section">
+
+            <h1>Dashboard Overview</h1>
+
+            <p>
+                Welcome to the University Staff Management Portal.
+                Manage your academic and administrative activities here.
+            </p>
+
+        </section>
+        <!-- STAFF PROFILE SECTION -->
+<section id="profile" class="dashboard-section">
+
+    <h1>Staff Profile</h1>
+
+    <div class="profile-details">
+
+        <div class="profile-item">
+            <strong>Full Name:</strong>
+            <span>Mary Wanjiku</span>
+        </div>
+
+        <div class="profile-item">
+            <strong>Staff ID:</strong>
+            <span>staff001</span>
+        </div>
+        
+        <div class="profile-item">
+            <strong>School:</strong>
+            <span>Computing and Informatics</span>
+        </div>
+
+        <div class="profile-item">
+            <strong>Department:</strong>
+            <span>Invention and Innovation</span>
+        </div>
+
+        <div class="profile-item">
+            <strong>Position:</strong>
+            <span>Lecturer</span>
+        </div>
+
+        <div class="profile-item">
+            <strong>Email Address:</strong>
+            <span>mary.wanjiku@karu.ac.ke</span>
+        </div>
+
+        <div class="profile-item">
+            <strong>Employment Status:</strong>
+            <span>Active</span>
+        </div>
+
+    </div>
+
+</section>
+<!-- STUDENT MANAGEMENT SECTION -->
+<section id="students" class="dashboard-section">
+
+    <h1>Student Management</h1>
+
+    <p>View and manage student academic records.</p>
+
+    <div class="student-search">
+        <input
+            type="text"
+            id="student-search"
+            placeholder="Search students by name or admission number..."
+        >
+    </div>
+
+    <div class="table-container">
+
+        <table id="student-table">
+
+            <thead>
+                <tr>
+                    <th>Admission Number</th>
+                    <th>Student Name</th>
+                    <th>Course</th>
+                    <th>Year</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>P100/001/2025</td>
+                    <td>John Kamau</td>
+                    <td>BSc Information Technology</td>
+                    <td>Year 2</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr>
+                    <td>P100/002/2026</td>
+                    <td>Mary Achieng</td>
+                    <td>BSc Information Technology</td>
+                    <td>Year 1</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr>
+                    <td>P101/003/2024</td>
+                    <td>Peter Mwangi</td>
+                    <td>BSc Computer Science</td>
+                    <td>Year 3</td>
+                    <td>Active</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+<!-- ACADEMIC MANAGEMENT SECTION -->
+<section id="academics" class="dashboard-section">
+
+    <h1>Academic Management</h1>
+
+    <p>Manage academic programmes and student unit registration.</p>
+
+    <div class="academic-cards">
+
+        <div class="academic-card">
+            <h3>Academic Programmes</h3>
+            <p>3</p>
+            <span>Available programmes</span>
+        </div>
+
+        <div class="academic-card">
+            <h3>Registered Units</h3>
+            <p>120</p>
+            <span>Units across programmes</span>
+        </div>
+
+        <div class="academic-card">
+            <h3>Academic Year</h3>
+            <p>2026/2027</p>
+            <span>Current academic year</span>
+        </div>
+
+    </div>
+
+    <h2>Academic Programmes</h2>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Programme Code</th>
+                    <th>Programme Name</th>
+                    <th>Duration</th>
+                    <th>School</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>BIT</td>
+                    <td>Bachelor of Information Technology</td>
+                    <td>4 Years</td>
+                    <td>Computing</td>
+                </tr>
+
+                <tr>
+                    <td>BCS</td>
+                    <td>Bachelor of Computer Science</td>
+                    <td>4 Years</td>
+                    <td>Computing</td>
+                </tr>
+
+                <tr>
+                    <td>BBA</td>
+                    <td>Bachelor of Business Administration</td>
+                    <td>4 Years</td>
+                    <td>Business</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+<!-- EXAMINATION MANAGEMENT SECTION -->
+<section id="examinations" class="dashboard-section">
+
+    <h1>Examination Management</h1>
+
+    <p>View examination schedules and manage examination activities.</p>
+
+    <div class="academic-cards">
+
+        <div class="academic-card">
+            <h3>Scheduled Exams</h3>
+            <p>12</p>
+            <span>Examinations scheduled</span>
+        </div>
+
+        <div class="academic-card">
+            <h3>Completed Exams</h3>
+            <p>8</p>
+            <span>Examinations completed</span>
+        </div>
+
+        <div class="academic-card">
+            <h3>Pending Results</h3>
+            <p>4</p>
+            <span>Results awaiting submission</span>
+        </div>
+
+    </div>
+
+    <h2>Examination Schedule</h2>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Unit Code</th>
+                    <th>Unit Name</th>
+                    <th>Examination Date</th>
+                    <th>Time</th>
+                    <th>Venue</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>COM210</td>
+                    <td>Structured Programming</td>
+                    <td>07/12/2026</td>
+                    <td>9:00 AM</td>
+                    <td>Rch 16</td>
+                </tr>
+
+                <tr>
+                    <td>COM213</td>
+                    <td>Database Systems</td>
+                    <td>09/12/2026</td>
+                    <td>2:00 PM</td>
+                    <td>Rch 18</td>
+                </tr>
+
+                <tr>
+                    <td>COM215</td>
+                    <td>Data Structures and Algorithms</td>
+                    <td>11/12/2026</td>
+                    <td>9:00 AM</td>
+                    <td>Rch 17</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+<!-- ATTENDANCE MANAGEMENT SECTION -->
+<section id="attendance" class="dashboard-section">
+
+    <h1>Attendance Management</h1>
+
+    <p>Monitor student attendance and view attendance records.</p>
+
+    <div class="academic-cards">
+
+        <div class="academic-card">
+            <h3>Total Students</h3>
+            <p>150</p>
+            <span>Registered students</span>
+        </div>
+
+        <div class="academic-card">
+            <h3>Present Today</h3>
+            <p>125</p>
+            <span>Students present</span>
+        </div>
+
+        <div class="academic-card">
+            <h3>Absent Today</h3>
+            <p>25</p>
+            <span>Students absent</span>
+        </div>
+
+    </div>
+
+    <h2>Student Attendance Records</h2>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Admission Number</th>
+                    <th>Student Name</th>
+                    <th>Unit Code</th>
+                    <th>Date</th>
+                    <th>Attendance Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>P100/001/2025</td>
+                    <td>John Kamau</td>
+                    <td>COM210</td>
+                    <td>04/12/2026</td>
+                    <td>Present</td>
+                </tr>
+
+                <tr>
+                    <td>P100/002/2025</td>
+                    <td>Mary Achieng</td>
+                    <td>COM210</td>
+                    <td>04/12/2026</td>
+                    <td>Absent</td>
+                </tr>
+
+                <tr>
+                    <td>P100/003/2024</td>
+                    <td>Peter Mwangi</td>
+                    <td>COM210</td>
+                    <td>04/12/2026</td>
+                    <td>Present</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+<!-- LEAVE APPLICATIONS SECTION -->
+<section id="leave" class="dashboard-section">
+
+    <h1>Leave Applications</h1>
+
+    <p>Submit leave requests and view your application details.</p>
+
+    <div class="academic-cards">
+
+        <div class="academic-card">
+            <h3>Annual Leave</h3>
+            <p>30 Days</p>
+            <span>Illustrative annual entitlement</span>
+        </div>
+
+        <div class="academic-card">
+            <h3>Applications</h3>
+            <p>2</p>
+            <span>Sample submitted applications</span>
+        </div>
+
+        <div class="academic-card">
+            <h3>Pending Requests</h3>
+            <p>1</p>
+            <span>Awaiting review</span>
+        </div>
+
+    </div>
+
+    <h2>Submit Leave Application</h2>
+
+    <form id="leave-form">
+
+        <div class="form-group">
+            <label for="leave-type">Leave Type</label>
+            <select id="leave-type" required>
+                <option value="">Select Leave Type</option>
+                <option value="Annual Leave">Annual Leave</option>
+                <option value="Sick Leave">Sick Leave</option>
+                <option value="Maternity Leave">Maternity Leave</option>
+                <option value="Paternity Leave">Paternity Leave</option>
+                <option value="Compassionate Leave">Compassionate Leave</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="start-date">Start Date</label>
+            <input type="date" id="start-date" required>
+        </div>
+
+        <div class="form-group">
+            <label for="end-date">End Date</label>
+            <input type="date" id="end-date" required>
+        </div>
+
+        <div class="form-group">
+            <label for="leave-reason">Reason for Leave</label>
+            <textarea id="leave-reason" rows="4"
+                placeholder="Explain your reason for requesting leave..."
+                required></textarea>
+        </div>
+
+        <button type="submit">Submit Application</button>
+
+        <p id="leave-message"></p>
+
+    </form>
+
+    <!-- MY LEAVE APPLICATIONS -->
+
+<div class="leave-history">
+
+    <h3>My Leave Applications</h3>
+
+    <div class="table-container">
+
+        <table id="leave-table">
+
+            <thead>
+                <tr>
+                    <th>Leave Type</th>
+                    <th>Start Date</th>
+                    <th>End Date</th>
+                    <th>Reason</th>
+                    <th>Status</th>
+                    <th>Date Submitted</th>
+                </tr>
+            </thead>
+
+            <tbody id="leave-table-body">
+                <!-- Applications will appear here -->
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+</section>
+<!-- ANNOUNCEMENTS SECTION -->
+<section id="announcements" class="dashboard-section">
+
+    <h2>University Announcements</h2>
+
+    <div class="announcement-card">
+        <h3>Semester Opening</h3>
+        <p>
+            All students are expected to report for the
+            new semester according to the university calendar.
+        </p>
+        <span>Academic Office</span>
+    </div>
+
+    <div class="announcement-card">
+        <h3>Examination Registration</h3>
+        <p>
+            Students should confirm their examination
+            registration before the announced deadline.
+        </p>
+        <span>Examination Office</span>
+    </div>
+
+    <div class="announcement-card">
+        <h3>Staff Meeting</h3>
+        <p>
+            All teaching staff are reminded to attend
+            the scheduled departmental meeting.
+        </p>
+        <span>Administration</span>
+    </div>
+
+</section>
+<!-- REPORTS SECTION -->
+<section id="reports" class="dashboard-section">
+
+    <h2>University Reports</h2>
+
+    <div class="report-cards">
+
+        <div class="report-card">
+            <h3>Total Students</h3>
+            <p>1,250</p>
+            <span>Registered Students</span>
+        </div>
+
+        <div class="report-card">
+            <h3>Teaching Staff</h3>
+            <p>85</p>
+            <span>Academic Employees</span>
+        </div>
+
+        <div class="report-card">
+            <h3>Pending Leave Applications</h3>
+            <p>6</p>
+            <span>Awaiting Approval</span>
+        </div>
+
+        <div class="report-card">
+            <h3>Departments</h3>
+            <p>8</p>
+            <span>Academic Departments</span>
+        </div>
+
+    </div>
+
+</section>
+
+   </main>
+
+<!-- BACK TO TOP BUTTON -->
+<button id="back-to-top" title="Back to Top">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
